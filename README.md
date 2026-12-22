@@ -2,6 +2,8 @@
 
 A suite of web development tools in a modern Chrome extension.
 
+<img src="docs/screenshot.png" alt="Web Master Tools popup with its four tools" width="340">
+
 ## Features
 
 ### Font Finder
@@ -80,7 +82,7 @@ chrome-extension-skeleton/
 
 ## License
 
-MIT License - use it however you like.
+[MIT License](LICENSE) - use it however you like.
 
 ---
 
